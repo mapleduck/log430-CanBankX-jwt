@@ -1,0 +1,10 @@
+{
+  "keys": [
+    {
+      "kty": "oct",
+      "alg": "HS256",
+      "k": "U3VwZXJTZWNyZXRLZXlGb3JEZXZPbmx5X011c3RCZUF0TGVhc3QyNTZCaXRzTG9uZ2NsZWFy",
+      "kid": "canbank-key"
+    }
+  ]
+}
